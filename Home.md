@@ -1,15 +1,15 @@
 # TODO
-## TUI:
+## TUI
 - [ ] Search Songs, Albums and Artists.
 - [ ] Non stop playing with recommendations.
 - [ ] Playback bar
 - [ ] Custom Shortcuts
 - [ ] Queue screen
 
-## Mobile-App:
+## Mobile-App
 - [ ] React Native App
 
-## Advanced Features:
+## Advanced Features
 - [ ] Adding responsiveness
 - [ ] Sync liked album, liked playlists, current playing, queue to backend
 - [ ] Fixing errors discovered in MVP
@@ -26,7 +26,7 @@
 - [ ] Build developer page
 - [ ] Fixing no other routes (404 page)
 
-## Maintenance and Improvements:
+## Maintenance and Improvements
 - [ ] Progressive Web App
 - [ ] Combine [backend](https://github.com/samay15jan/sparklines-backend) & [frontend](https://github.com/samay15jan/sparklines)
 - [ ] Docs (retype)
